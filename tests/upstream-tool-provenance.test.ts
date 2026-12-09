@@ -32,7 +32,7 @@ test("yt-dlp signed checksum parser는 canonical unique rows만 받는다", () =
 test("repository pins the reviewed yt-dlp release signing key and fingerprint", async () => {
   const [source, key] = await Promise.all([
     readFile(path.join(root, "scripts/verify-upstream-tool-provenance.ts"), "utf8"),
-    readFile(path.join(root, "security/yt-dlp-2026.07.04-public.key"), "utf8")
+    readFile(path.join(root, "security/yt-dlp-2026.12.06-public.key"), "utf8")
   ]);
   assert.match(source, /AC0CBBE6848D6A873464AF4E57CF65933B5A7581/u);
   assert.match(source, /VALIDSIG/u);

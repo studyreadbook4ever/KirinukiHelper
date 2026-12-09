@@ -993,14 +993,14 @@ console.log(JSON.stringify({
   linuxPreviewRedistributedRuntime: [
     "Electron 43.8.4 with bundled Chromium/Node notices",
     "FFmpeg/ffprobe n8.1.2 GPL-3.0-or-later sidecars with exact source offer",
-    "yt-dlp 2026.07.04 standalone with pinned upstream source",
+    "yt-dlp 2026.12.06 standalone with pinned upstream source",
     "Kirinuki-Engine-linux-preview-SOURCE-OFFER.txt"
   ],
   runtimeDownloaded: [
     "whisper.cpp MIT",
     "OpenAI Whisper models MIT",
     "Silero VAD MIT",
-    "yt-dlp 2026.07.04 Unlicense + ejs/ISC/MIT"
+    "yt-dlp 2026.12.06 Unlicense + yt-dlp-ejs 0.9.0 Unlicense/ISC/MIT"
   ],
   webAndSourceRunSystemProvidedNotRedistributed: [
     "FFmpeg/ffprobe",

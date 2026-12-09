@@ -61,7 +61,7 @@ FFmpeg, yt-dlp, Electron, Whisper model 또는 npm build tool을 포함하지 �
 | `@electron/packager` | `20.3.0` | BSD-2-Clause build 도구 |
 | `@electron/fuses` | `2.1.3` | MIT build 도구 |
 | FFmpeg·ffprobe | `n8.1.2`, Shaka tag `n8.1.2-1` | target별 binary·license 포함, buildconf/대응 소스 gate 미완료 |
-| yt-dlp standalone | `2026.07.04` | target별 binary 포함, embedded Python/EJS inventory 미완료 |
+| yt-dlp standalone | `2026.12.06` | target별 binary 포함, embedded Python/EJS inventory 미완료 |
 
 지원 installer는 Windows x64 NSIS, macOS arm64 DMG, Linux x64 deb 세 개뿐입니다.
 정식 세 OS 산출물은 unsigned이고 macOS는 unnotarized입니다. exact hash가 맞고 native
@@ -77,8 +77,8 @@ SBOM·provenance·signing 조건이 하나라도 남으면 공개 배포하지 �
 내려받는 항목입니다.
 
 <!-- attribution-id: yt-dlp -->
-- `yt-dlp` Unix zipimport 2026.07.04 — Unlicense; embedded yt-dlp-ejs 0.8.0
-  (Unlicense), Meriyah 6.1.4(ISC), Astring 1.9.0(MIT).
+- `yt-dlp` Unix zipimport 2026.12.06 — Unlicense; embedded yt-dlp-ejs 0.9.0
+  (Unlicense), Meriyah 7.4.2(ISC), Astring 1.9.0(MIT).
 <!-- attribution-id: whisper-cpp -->
 - whisper.cpp v1.8.6 commit `23ee03506a91ac3d3f0071b40e66a430eebdfa1d` — MIT;
   local source build only.

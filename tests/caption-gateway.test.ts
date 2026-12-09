@@ -1163,8 +1163,8 @@ test("관리형 gateway는 health·문서 capability·Whisper-only 기능을 제
     schema: LOCAL_VOD_RUNTIME_SCHEMA,
     kind: "caption-vod",
     ready: true,
-    ytDlp: { version: "2026.07.04" },
-    ejs: { version: "0.8.0" },
+    ytDlp: { version: "2026.12.06" },
+    ejs: { version: "0.9.0" },
     instanceNonce: VOD_INSTANCE_NONCE
   });
   assert.equal(Object.hasOwn(health.body, "token"), false);

@@ -55,7 +55,7 @@ UI는 제품에 두지 않습니다.
 포함합니다.
 
 - FFmpeg·ffprobe `n8.1.2`, Shaka distribution tag `n8.1.2-1`
-- yt-dlp `2026.07.04` official standalone executable
+- yt-dlp `2026.12.06` official standalone executable
 - 해당 FFmpeg license 파일
 
 URL·바이트·SHA-256 검증은 패키징 전에 수행합니다. 그러나 hash가 맞는다는 사실은
@@ -77,15 +77,15 @@ floating `latest`, 임의 mirror, cookie 또는 사용자 설정으로 검증을
 않습니다.
 
 <!-- attribution-id: yt-dlp -->
-### yt-dlp Unix zipimport 2026.07.04
+### yt-dlp Unix zipimport 2026.12.06
 
 - Artifact: `yt-dlp`
-- URL: https://github.com/yt-dlp/yt-dlp/releases/download/2026.07.04/yt-dlp
-- Size: `3071553`
-- SHA-256: `495be29ff4d9d4e9be7eabdfef225221e5d5282e77f2f505abc6dca80349f3fd`
+- URL: https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp
+- Size: `3074680`
+- SHA-256: `72dc239eb5d7706361f166198753981d5353ef2d44672d0a5034a57ce595b26d`
 - Upstream: https://github.com/yt-dlp/yt-dlp — Unlicense
 
-이 파일에는 yt-dlp-ejs 0.8.0(Unlicense), Meriyah 6.1.4(ISC), Astring
+이 파일에는 yt-dlp-ejs 0.9.0(Unlicense), Meriyah 7.4.2(ISC), Astring
 1.9.0(MIT)의 고지가 포함됩니다. installer에 들어가는 target별 standalone과는
 별개의 artifact이므로 고지를 서로 대체하지 않습니다.
 

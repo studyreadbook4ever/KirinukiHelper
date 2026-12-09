@@ -530,7 +530,7 @@ export const THIRD_PARTY_ATTRIBUTIONS = [
     id: "yt-dlp",
     kind: "runtime-downloaded",
     name: "yt-dlp Unix zipimport executable",
-    version: "2026.07.04",
+    version: "2026.12.06",
     license: "Unlicense",
     upstream: "https://github.com/yt-dlp/yt-dlp",
     purpose: "권한이 확인된 공개 YouTube·SOOP VOD의 선택 구간을 준비합니다.",
@@ -538,21 +538,21 @@ export const THIRD_PARTY_ATTRIBUTIONS = [
     artifacts: [{
       name: "yt-dlp",
       url:
-        "https://github.com/yt-dlp/yt-dlp/releases/download/2026.07.04/yt-dlp",
-      size: 3_071_553,
+        "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp",
+      size: 3_074_680,
       sha256:
-        "495be29ff4d9d4e9be7eabdfef225221e5d5282e77f2f505abc6dca80349f3fd"
+        "72dc239eb5d7706361f166198753981d5353ef2d44672d0a5034a57ce595b26d"
     }],
     embeddedComponents: [
       {
         name: "yt-dlp-ejs",
-        version: "0.8.0",
+        version: "0.9.0",
         license: "Unlicense",
         upstream: "https://github.com/yt-dlp/ejs"
       },
       {
         name: "Meriyah",
-        version: "6.1.4",
+        version: "7.4.2",
         license: "ISC",
         upstream: "https://github.com/meriyah/meriyah"
       },
@@ -663,7 +663,7 @@ export const THIRD_PARTY_ATTRIBUTIONS = [
       "@electron/fuses@2.1.3 (MIT)",
       "electron-builder@26.15.3 (MIT; build-only transitive licenses separately gated)",
       "Electron 43.8.4 bundled Chromium/Node notices",
-      "FFmpeg/ffprobe n8.1.2 and yt-dlp 2026.07.04 target sidecars",
+      "FFmpeg/ffprobe n8.1.2 and yt-dlp 2026.12.06 target sidecars",
       "package-lock.json에 고정된 installer build transitive dependencies"
     ],
     lockfile: "package-lock.json",

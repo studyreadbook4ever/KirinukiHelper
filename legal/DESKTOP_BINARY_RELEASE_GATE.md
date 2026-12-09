@@ -116,7 +116,7 @@ installer·signed checksum과 함께 공개합니다. archive가 없거나 tree/
 | `@electron/fuses` | `2.1.3` | fuse 설정·readback |
 | `@electron/osx-sign` | `2.6.0` | macOS nested executable·app signing |
 | FFmpeg·ffprobe | `n8.1.2`, Shaka tag `n8.1.2-1` | target media sidecar |
-| yt-dlp | `2026.07.04` | target public-VOD sidecar |
+| yt-dlp | `2026.12.06` | target public-VOD sidecar |
 
 npm wrapper·build 도구는 `package-lock.json`의 exact version, HTTPS registry URL,
 integrity로 고정합니다. target sidecar의 URL·크기·SHA-256은
@@ -171,8 +171,8 @@ yt-dlp-ejs와 기타 embedded component를 포함할 수 있습니다. 각 Windo
 macOS arm64, Linux x64 binary에서 실제 inventory와 notice를 수집합니다. 저장소
 source-run용 Unix zipimport 고지를 그대로 복사해 완료 처리하지 않습니다.
 
-- Source/license: https://github.com/yt-dlp/yt-dlp/tree/2026.07.04
-- Artifacts: https://github.com/yt-dlp/yt-dlp/releases/tag/2026.07.04
+- Source/license: https://github.com/yt-dlp/yt-dlp/tree/2026.12.06
+- Artifacts: https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.06
 
 ## 서명·공증 hard gate
 
