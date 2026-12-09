@@ -49,6 +49,8 @@ UI는 제품에 두지 않습니다.
 엔진은 Electron 43.8.4을 **UI shell이 아니라 background runtime**으로 사용합니다.
 빌드 입력은 `electron-builder@26.15.3`, `@electron/asar@4.2.1`,
 `@electron/packager@20.3.0`, `@electron/fuses@2.1.3`과 exact lockfile입니다.
+`app-builder-lib`는 파일 기반 tar API에 `tar@8.1.5`를 사용합니다.
+`@electron/rebuild`는 헤더 스트림을 tar 8 API로 처리하는 `node-gyp@13.2.0`을 사용합니다.
 설치 후 운영체제 로그인 시 화면 없이 시작하며 loopback에만 bind합니다.
 
 각 설치기는 `src/desktop/tool-manifest.ts`에 고정된 다음 target용 파일도
@@ -138,7 +140,9 @@ installer가 포함하는 Electron·FFmpeg·ffprobe·yt-dlp에는 적용되지 �
 - **ffprobe** — `ffprobe -version`과 같은 build family를 확인합니다.
   https://ffmpeg.org/ffprobe.html
 <!-- attribution-id: nodejs -->
-- **Node.js 22.17.0+** — 저장소 CLI/build host입니다. https://github.com/nodejs/node
+- **Node.js 22.17.0+** — 저장소 CLI 최소 버전입니다. 설치기 빌드 CI는
+  Node.js 22.24.0을 사용합니다. `node-gyp@13.2.0`이 Node.js 22에서 요구하는
+  최소 패치는 22.22.2입니다. https://github.com/nodejs/node
 <!-- attribution-id: python -->
 - **Python 3.11+** — source-run yt-dlp zipimport host입니다. https://www.python.org/
 <!-- attribution-id: chromium -->

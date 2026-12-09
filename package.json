@@ -87,7 +87,15 @@
     "@types/node": "20.19.43",
     "electron": "43.8.4",
     "electron-builder": "26.15.3",
-    "tar": "7.5.22",
+    "tar": "8.1.5",
     "typescript": "5.9.3"
+  },
+  "overrides": {
+    "app-builder-lib": {
+      "tar": "$tar"
+    },
+    "@electron/rebuild": {
+      "node-gyp": "13.2.0"
+    }
   }
 }

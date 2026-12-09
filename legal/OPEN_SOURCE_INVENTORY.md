@@ -104,7 +104,7 @@ archive만으로 완성 binary의 SBOM이 되지는 않습니다.
 <!-- attribution-id: ffprobe -->
 - ffprobe — FFmpeg와 같은 build family 기준.
 <!-- attribution-id: nodejs -->
-- Node.js 22.17.0+ — 저장소 CLI/build host.
+- Node.js 22.17.0+ — 저장소 CLI 최소 버전. 설치기 빌드 CI는 Node.js 22.24.0 사용.
 <!-- attribution-id: python -->
 - Python 3.11+ — source-run yt-dlp/선택 도구 host.
 <!-- attribution-id: chromium -->
