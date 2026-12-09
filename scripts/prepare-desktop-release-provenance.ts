@@ -153,7 +153,7 @@ async function extractExactRegularTree(): Promise<void> {
   await list({
     file: DESKTOP_RELEASE_PROVENANCE_ARCHIVE_PATH,
     strict: true,
-    onentry: (entry) => {
+    onEntry: (entry) => {
       entries.push(entry.path);
       if (entry.type !== "File" || entry.path.includes("\\")) {
         invalid.push(entry.path);
@@ -174,7 +174,7 @@ async function extractExactRegularTree(): Promise<void> {
     file: DESKTOP_RELEASE_PROVENANCE_ARCHIVE_PATH,
     strict: true,
     preservePaths: false,
-    noChmod: true,
+    chmod: false,
     noMtime: true,
     filter: (entryPath, entry) => (
       "type" in entry

@@ -20,9 +20,9 @@ const YT_DLP_SIGNING_FINGERPRINT =
 const YT_DLP_PUBLIC_KEY_SHA256 =
   "45d6b415928b5f3e228b461fa9e6d7eb56a824931c785ece00279a06c7a6d6e5";
 const YT_DLP_SUMS_SHA256 =
-  "eca42575010efc77b8dc1e263c57e19c4bddc42d3e08ba789ccde72c97d48c64";
+  "5c1fd3cea8ab22020eda0e5abc37167c7fe9a9c5c671be4eec066febf72bdb0f";
 const YT_DLP_SUMS_SIGNATURE_SHA256 =
-  "3fb88fc2f120ccae9572e5018136a25ff74954da2366936b87bd09eab2ac09c6";
+  "28bb7b006735fead022ce8176ff255d6f76c994ab2e7b2d66dc87eb96faa45a3";
 const MAX_PROVENANCE_BYTES = 256 * 1024;
 
 function invariant(condition: unknown, message: string): asserts condition {

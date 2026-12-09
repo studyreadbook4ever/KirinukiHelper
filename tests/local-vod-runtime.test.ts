@@ -107,18 +107,18 @@ function fixtureConfig() {
   });
 }
 
-test("yt-dlp는 공식 2026.07.04 zipimport와 bundled EJS를 불변 pin한다", () => {
-  assert.equal(PINNED_YT_DLP.version, "2026.07.04");
+test("yt-dlp는 공식 2026.12.06 zipimport와 bundled EJS를 불변 pin한다", () => {
+  assert.equal(PINNED_YT_DLP.version, "2026.12.06");
   assert.equal(
     PINNED_YT_DLP.url,
-    "https://github.com/yt-dlp/yt-dlp/releases/download/2026.07.04/yt-dlp"
+    "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp"
   );
-  assert.equal(PINNED_YT_DLP.size, 3_071_553);
+  assert.equal(PINNED_YT_DLP.size, 3_074_680);
   assert.equal(
     PINNED_YT_DLP.sha256,
-    "495be29ff4d9d4e9be7eabdfef225221e5d5282e77f2f505abc6dca80349f3fd"
+    "72dc239eb5d7706361f166198753981d5353ef2d44672d0a5034a57ce595b26d"
   );
-  assert.equal(PINNED_YT_DLP.bundledJavascript.version, "0.8.0");
+  assert.equal(PINNED_YT_DLP.bundledJavascript.version, "0.9.0");
   assert.deepEqual(
     PINNED_YT_DLP.bundledJavascript.dependencies,
     ["Meriyah", "Astring"]
@@ -150,7 +150,7 @@ test("XDG 경로는 자막 stack과 독립된 VOD runtime namespace를 쓴다", 
       "data",
       "kirinuki-vod-runtime",
       "bin",
-      "yt-dlp-2026.07.04"
+      "yt-dlp-2026.12.06"
     )
   );
   assert.equal(paths.packageRoot, FIXTURE_PACKAGE_ROOT);
@@ -411,8 +411,8 @@ test("gateway child 환경은 비밀을 제거하고 관리형 절대 도구와 
   assert.equal(environment.KIRINUKI_VOD_RUNTIME_SCHEMA, LOCAL_VOD_RUNTIME_SCHEMA);
   assert.equal(environment.KIRINUKI_VOD_RUNTIME_KIND, "caption-vod");
   assert.equal(environment.KIRINUKI_VOD_RUNTIME_READY, "1");
-  assert.equal(environment.KIRINUKI_VOD_YT_DLP_VERSION, "2026.07.04");
-  assert.equal(environment.KIRINUKI_VOD_EJS_VERSION, "0.8.0");
+  assert.equal(environment.KIRINUKI_VOD_YT_DLP_VERSION, "2026.12.06");
+  assert.equal(environment.KIRINUKI_VOD_EJS_VERSION, "0.9.0");
   assert.equal(environment.KIRINUKI_VOD_INSTANCE_NONCE, TEST_INSTANCE_NONCE);
   assert.equal(
     String(environment.PATH).split(path.delimiter)[0],
@@ -532,7 +532,7 @@ test("실제 toolchain probe 계약은 exact Python→yt-dlp와 ffmpeg 기능을
       return { status: 0, stdout: "Python 3.12.4\n", stderr: "" };
     }
     if (executable === config.python.path) {
-      return { status: 0, stdout: "2026.07.04\n", stderr: "" };
+      return { status: 0, stdout: "2026.12.06\n", stderr: "" };
     }
     if (executable === config.ffmpeg.path && args[0] === "-version") {
       return { status: 0, stdout: "ffmpeg version 7.1.1\n", stderr: "" };
@@ -641,7 +641,7 @@ test("PID identity는 exact CLI·foreground·proc start tick·boot ID를 함께 
 
 test("도움말은 managed artifact·loopback·무인증 계약을 드러낸다", () => {
   const text = helpText();
-  assert.match(text, /yt-dlp 2026\.07\.04/u);
+  assert.match(text, /yt-dlp 2026\.12\.06/u);
   assert.match(text, /127\.0\.0\.1:4319/u);
   assert.match(text, /쿠키·로그인·API 키/u);
   assert.match(text, /systemd 미사용/u);

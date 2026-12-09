@@ -12,9 +12,9 @@ export const DESKTOP_FFMPEG_RELEASE = Object.freeze({
 });
 
 export const DESKTOP_YT_DLP_RELEASE = Object.freeze({
-  version: "2026.07.04",
+  version: "2026.12.06",
   baseUrl:
-    "https://github.com/yt-dlp/yt-dlp/releases/download/2026.07.04"
+    "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06"
 });
 
 export interface DesktopToolArtifact {
@@ -64,9 +64,9 @@ const TARGET_VALUES = Object.freeze({
     ffprobeSha256:
       "065d3c56926052a76e884c4e4b51b7d95248da9391ab7effdcca6b94ceab98cf",
     ytDlpAsset: "yt-dlp_linux",
-    ytDlpSize: 39_924_536,
+    ytDlpSize: 41_146_552,
     ytDlpSha256:
-      "6bbb3d314cde4febe36e5fa1d55462e29c974f63444e707871834f6d8cc210ae"
+      "babeaad74de6d6457ea026b3934fff8de57e0d65a353d93895957af07c427046"
   },
   "darwin-arm64": {
     ffmpegVersion: "n8.1.2",
@@ -80,9 +80,9 @@ const TARGET_VALUES = Object.freeze({
     ffprobeSha256:
       "ded4c698b8ff38d0bc1fd30fcc5e768dc46f58bc15a8dfd61f98615ba49cde5c",
     ytDlpAsset: "yt-dlp_macos",
-    ytDlpSize: 38_256_544,
+    ytDlpSize: 37_491_008,
     ytDlpSha256:
-      "498bd0dae17855c599d371d68ec5bafc439a9d8640e838be25c765a9792f261b"
+      "4cc85940e10e5d7f8705d1461dba87fda6d9f703fc3ea3de978349c4492c1417"
   },
   "win32-x64": {
     ffmpegVersion: "n8.1.2",
@@ -96,9 +96,9 @@ const TARGET_VALUES = Object.freeze({
     ffprobeSha256:
       "fc37ca23d31ee08bb8f7e108edf3822f6ef3efc1a8d306bbe0b779190230710b",
     ytDlpAsset: "yt-dlp.exe",
-    ytDlpSize: 18_226_085,
+    ytDlpSize: 23_634_477,
     ytDlpSha256:
-      "52fe3c26dcf71fbdc85b528589020bb0b8e383155cfa81b64dd447bbe35e24b8"
+      "ac8abef21e2c2a6a341cff7969b05497aad40390b22beb5ab1bd1cdcf8792df5"
   }
 } satisfies Readonly<Partial<Record<DesktopBundleTarget, TargetValues>>>);
 

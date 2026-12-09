@@ -37,22 +37,22 @@ export const VOD_INSTANCE_NONCE_BYTES = 32;
 /**
  * Official yt-dlp Unix zipimport artifact. This artifact is intentionally
  * immutable: setup accepts it only when both its byte length and SHA-256 match.
- * The 2026.07.04 zipimport release includes yt-dlp-ejs 0.8.0 together with its
+ * The 2026.12.06 zipimport release includes yt-dlp-ejs 0.9.0 together with its
  * Meriyah and Astring JavaScript dependencies, so no floating npm download is
  * performed at runtime.
  */
 export const PINNED_YT_DLP = Object.freeze({
-  version: "2026.07.04",
+  version: "2026.12.06",
   name: "yt-dlp",
   url:
-    "https://github.com/yt-dlp/yt-dlp/releases/download/2026.07.04/yt-dlp",
-  size: 3_071_553,
+    "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp",
+  size: 3_074_680,
   sha256:
-    "495be29ff4d9d4e9be7eabdfef225221e5d5282e77f2f505abc6dca80349f3fd",
+    "72dc239eb5d7706361f166198753981d5353ef2d44672d0a5034a57ce595b26d",
   kind: "official-unix-zipimport",
   bundledJavascript: Object.freeze({
     package: "yt-dlp-ejs",
-    version: "0.8.0",
+    version: "0.9.0",
     dependencies: Object.freeze(["Meriyah", "Astring"])
   })
 });

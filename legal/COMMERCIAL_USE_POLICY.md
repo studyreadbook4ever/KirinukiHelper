@@ -84,7 +84,7 @@ FFmpeg·ffprobe·yt-dlp를 포함하므로 이 system-provided 분류를 재사�
 
 Electron `43.8.4`, `electron-builder@26.15.3`, `@electron/asar@4.2.1`,
 `@electron/packager@20.3.0`, `@electron/fuses@2.1.3`,
-FFmpeg/ffprobe `n8.1.2`(Shaka build `n8.1.2-1`)와 yt-dlp `2026.07.04`를 핀했다는 사실은
+FFmpeg/ffprobe `n8.1.2`(Shaka build `n8.1.2-1`)와 yt-dlp `2026.12.06`를 핀했다는 사실은
 라이선스 승인과 다릅니다. Electron/Chromium/Node 전체 SBOM, packaging
 dependency의 BSD-2-Clause 등 새 license ID 검토, FFmpeg의 실제 LGPL/GPL
 조건·대응 소스, yt-dlp standalone embedded component 고지가 완료될 때까지

@@ -191,28 +191,28 @@ whisper.cpp MIT 한 줄만으로 향후 배포 바이너리의 모든 embedded �
   `2aa269b785eeb53a82983a20501ddf7c1d9c48e33ab63a41391ac6c9f7fb6987`
 
 <!-- attribution-id: yt-dlp -->
-### yt-dlp Unix zipimport executable 2026.07.04
+### yt-dlp Unix zipimport executable 2026.12.06
 
 - License: Unlicense
 - Upstream: https://github.com/yt-dlp/yt-dlp
 - License source:
-  https://github.com/yt-dlp/yt-dlp/blob/2026.07.04/LICENSE
+  https://github.com/yt-dlp/yt-dlp/blob/2026.12.06/LICENSE
 - Official artifact: `yt-dlp`
 - URL:
-  https://github.com/yt-dlp/yt-dlp/releases/download/2026.07.04/yt-dlp
-- Size: `3071553` bytes
+  https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp
+- Size: `3074680` bytes
 - SHA-256:
-  `495be29ff4d9d4e9be7eabdfef225221e5d5282e77f2f505abc6dca80349f3fd`
+  `72dc239eb5d7706361f166198753981d5353ef2d44672d0a5034a57ce595b26d`
 
 이 exact zipimport artifact에는 YouTube JavaScript challenge 처리를 위한
-`yt-dlp-ejs` 0.8.0(Unlicense)가 포함됩니다. 그 생성된 JavaScript header가
+`yt-dlp-ejs` 0.9.0(Unlicense)가 포함됩니다. 그 생성된 JavaScript header가
 다음 bundled dependencies와 라이선스 원문을 함께 보존합니다.
 
-- Meriyah 6.1.4 — ISC — Copyright (c) 2019 and later, KFlash and others —
+- Meriyah 7.4.2 — ISC — Copyright (c) 2019 and later, KFlash and others —
   https://github.com/meriyah/meriyah
 - Astring 1.9.0 — MIT — Copyright (c) 2015 David Bonnet —
   https://github.com/davidbonnet/astring
-- yt-dlp-ejs 0.8.0 — Unlicense — https://github.com/yt-dlp/ejs
+- yt-dlp-ejs 0.9.0 — Unlicense — https://github.com/yt-dlp/ejs
 
 Meriyah의 ISC 조건은 저작권·허가 고지를 모든 사본에 보존하는 것이고,
 Astring의 MIT 조건은 저작권·허가 고지를 소프트웨어의 모든 사본 또는 상당
@@ -268,12 +268,12 @@ Electron runtime에는 Chromium, Node.js와 다수의 제3자 구성요소가 �
 `--enable-nonfree`가 없음을 확인하며 적용 조건에 맞는 라이선스 원문·대응 소스
 또는 source offer를 제공하기 전에는 공개 배포하지 않습니다.
 
-### yt-dlp 2026.07.04 standalone sidecar
+### yt-dlp 2026.12.06 standalone sidecar
 
 - License: Unlicense
 - Source and license:
-  https://github.com/yt-dlp/yt-dlp/tree/2026.07.04
-- Release: https://github.com/yt-dlp/yt-dlp/releases/tag/2026.07.04
+  https://github.com/yt-dlp/yt-dlp/tree/2026.12.06
+- Release: https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.06
 
 저장소 전용 Unix zipimport artifact와 달리 로컬 엔진 installer는 대상별 official
 standalone executable을 포함합니다. standalone에 포함된 Python runtime,

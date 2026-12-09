@@ -32,7 +32,7 @@ if (process.argv.slice(2).length > 0) {
   throw new TypeError("사용법: check-third-party-licenses.ts");
 }
 const EXPECTED_NPM_INVENTORY_SHA256 =
-  "ae0b8af6bb3a00062616edc0a17a8c040df10a775a3ce6bf4af5f52a8155353f";
+  "d99230f1151a3eb2768d7487cf8e4326189eccf2b5e4c5c123204eb3bf986168";
 const EXPECTED_PROJECT_UNLICENSE_SIZE = 1_212;
 const EXPECTED_PROJECT_UNLICENSE_SHA256 =
   "b5065838cbac452dfc855ba6e6e031481ad2c68406f70d21ead9321374653e6c";
@@ -310,7 +310,7 @@ assertExactObject(
     "@types/node": "20.19.43",
     electron: "43.8.4",
     "electron-builder": "26.15.3",
-    tar: "7.5.22",
+    tar: "8.1.5",
     typescript: "5.9.3"
   },
   "development dependency"
@@ -959,8 +959,8 @@ assert(
   "Whisper 시작은 source·VOD·caption runtime 고지의 크기/SHA를 모두 검증해야 합니다."
 );
 assert(
-  /node-version:\s*["']22\.17\.0["']/u.test(typescriptQualityWorkflowText),
-  "GitHub TypeScript quality workflow는 프로젝트 최소 Node 22.17.0에서 실행돼야 합니다."
+  /node-version:\s*["']22\.24\.0["']/u.test(typescriptQualityWorkflowText),
+  "GitHub TypeScript quality workflow는 네이티브 빌드 도구가 지원하는 Node 22.24.0에서 실행돼야 합니다."
 );
 assert(
   !/uses:\s*[^\s@]+@v\d+/u.test(typescriptQualityWorkflowText),
@@ -993,14 +993,14 @@ console.log(JSON.stringify({
   linuxPreviewRedistributedRuntime: [
     "Electron 43.8.4 with bundled Chromium/Node notices",
     "FFmpeg/ffprobe n8.1.2 GPL-3.0-or-later sidecars with exact source offer",
-    "yt-dlp 2026.07.04 standalone with pinned upstream source",
+    "yt-dlp 2026.12.06 standalone with pinned upstream source",
     "Kirinuki-Engine-linux-preview-SOURCE-OFFER.txt"
   ],
   runtimeDownloaded: [
     "whisper.cpp MIT",
     "OpenAI Whisper models MIT",
     "Silero VAD MIT",
-    "yt-dlp 2026.07.04 Unlicense + ejs/ISC/MIT"
+    "yt-dlp 2026.12.06 Unlicense + yt-dlp-ejs 0.9.0 Unlicense/ISC/MIT"
   ],
   webAndSourceRunSystemProvidedNotRedistributed: [
     "FFmpeg/ffprobe",

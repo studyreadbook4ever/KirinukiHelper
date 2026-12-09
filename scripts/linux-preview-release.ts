@@ -173,7 +173,8 @@ Opus v1.6.1 — https://github.com/xiph/opus/tree/v1.6.1
 Mbed TLS v3.4.1 — https://github.com/Mbed-TLS/mbedtls/tree/v3.4.1
 
 Other redistributed runtime source and notices:
-yt-dlp 2026.07.04 — https://github.com/yt-dlp/yt-dlp/tree/2026.07.04
+yt-dlp 2026.12.06 — https://github.com/yt-dlp/yt-dlp/tree/2026.12.06
+yt-dlp-ejs 0.9.0 — https://github.com/yt-dlp/ejs/tree/0.9.0
 Electron 43.8.4 — https://github.com/electron/electron/tree/v43.8.4
 The installed package also carries the applicable license texts and Electron Chromium notices.
 

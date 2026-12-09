@@ -488,8 +488,8 @@ export async function createLocalMediaEngineV2Fixture(
           schema: LOCAL_MEDIA_ENGINE_VOD_RUNTIME_SCHEMA,
           kind: "vod-only",
           ready: true,
-          ytDlp: { version: "2026.07.04" },
-          ejs: { version: "0.8.0" },
+          ytDlp: { version: "2026.12.06" },
+          ejs: { version: "0.9.0" },
           instanceNonce
         },
         sessionEncryption

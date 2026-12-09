@@ -6,6 +6,23 @@ import { fileURLToPath } from "node:url";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 
+test("installer 의존성은 감사에서 확인한 tar, node-gyp, cross-spawn 단일 버전을 사용한다", async () => {
+  const lock = JSON.parse(await readFile(path.join(root, "package-lock.json"), "utf8")) as {
+    packages: Record<string, { version?: string }>;
+  };
+  for (const [name, expectedVersion] of Object.entries({
+    tar: "8.1.5",
+    "node-gyp": "13.2.0",
+    "cross-spawn": "7.1.2"
+  })) {
+    const modulePath = `node_modules/${name}`;
+    const versions = Object.entries(lock.packages)
+      .filter(([location]) => location === modulePath || location.endsWith(`/${modulePath}`))
+      .map(([, { version }]) => version);
+    assert.deepEqual(versions, [expectedVersion], name);
+  }
+});
+
 test("installed desktop main은 평상시 windowless이고 컷 창은 native smoke에서만 연다", async () => {
   const [main, supervisor, packageFiles, packageScript] = await Promise.all([
     readFile(path.join(root, "src/desktop/main.ts"), "utf8"),
@@ -92,7 +109,7 @@ test("installer config는 unsigned CI와 signed public-release·managed uninstal
   }
   assert.match(packageManifest, /"electron-builder": "26\.15\.3"/u);
   assert.match(packageManifest, /"@electron\/osx-sign": "2\.6\.0"/u);
-  assert.match(packageManifest, /"tar": "7\.5\.22"/u);
+  assert.match(packageManifest, /"tar": "8\.1\.5"/u);
   assert.doesNotMatch(packageManifest, /electron-updater/u);
   assert.match(packageScript, /unsigned-ci-test-only-never-publish/u);
   assert.match(packageScript, /verified-public-release/u);
